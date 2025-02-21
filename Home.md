@@ -1,6 +1,8 @@
 This is a fork of the Duet3D´s RepRapFirmware.
 
-# Additional features
+Releases are tagged in the *bigrep/master* branch.
+
+# Additional supports
 
 ## RepRapFirmware
 * Powermeter
